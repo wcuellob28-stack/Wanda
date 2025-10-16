@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehiculos - AutoRent S.A.S.</title>
+     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            color: #333;
+        }
+
+        nav {
+            background-color: #05c926;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 1rem;
+        }
+
+        nav ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a.active,
+        nav ul li a:hover {
+            color: #ff6200;
+        }
+
+        .contact {
+            padding: 2rem;
+            max-width: 500px;
+            margin: 0 auto;
+            text-align: center;
+            background-color: #ffffff;
+        }
+
+        .contact h2 {
+            color: #35ff50;
+            margin-bottom: 1rem;
+        }
+
+        .contact form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact label {
+            color: #333;
+            font-weight: bold;
+        }
+
+        .contact input,
+        .contact textarea {
+            padding: 0.5rem;
+            border: 1px solid #21ff0c;
+        }
+
+        .contact button {
+            background-color: #ff6200;
+            color: #ffffff;
+            padding: 0.75rem;
+            border: none;
+            cursor: pointer;
+        }
+
+        .contact button:hover {
+            background-color: #e05500;
+        }
+
+        @media (max-width: 600px) {
+            nav ul li {
+                display: block;
+                margin: 0.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section id="vehiculos" class="vehiculos">
+            <h2>Nuestros vehiculos</h2>
+            <div class="vehiculos-container">
+                <div class="vehiculos">
+                    <img src="https://caracol.com.co/resizer/v2/TCSIUDFYWVPZVI3UE3ZPJZXIIM.jpg?auth=0415acbbf8c9005c36efd86c5a47b9df657cf0b8aec92fd4642e9746494b6542&width=650&height=488&quality=70&smart=true" alt="Chevrolet">
+                    <h3>Chevrolet Beat</h3>
+                    <p>Combina estilo, economía y confort.</p>
+                </div>
+                <div class="vehiculos">
+                    <img src="https://www.elcarrocolombiano.com/wp-content/webp-express/webp-images/uploads/2020/06/20200630-CHEVROLET-SPARK-GT-10-ANOS-EN-COLOMBIA-11.jpg.webp" alt="Spark">
+                    <h3>Spark GT</h3>
+                    <p>es un hatchback compacto, perfecto para moverse ágilmente por la ciudad.</p>
+                </div>
+                <div class="vehiculos">
+                    <img src="https://www.revistaautocrash.com/wp-content/uploads/2016/02/Nueva-Renault-Duster.jpg" alt="Renault">
+                    <h3> Renault Duster</h3>
+                    <p>SUV ideal para quienes buscan comodidad, espacio y potencia en cada viaje.</p>
+                </div>
+                <div class="vehiculos">
+                    <img src="https://acroadtrip.blob.core.windows.net/catalogo-imagenes/m/RT_V_a217ed52d6ba40eb839c3d58f5e12527.webp" alt="Mazda">
+                    <h3>Mazda 2</h3>
+                    <p>No se rinde. Este hatchback compacto ha sabido adaptarse a los cambios del mercado con buen diseño, excelente calidad de ensamble y tecnología justa.</p>
+                </div>
+                
+            </div>
+        </section>
+
+    </main>
+     <footer>
+        <P>&copy; AutoRent S.A.S.  2025 </P>
+    </footer>
+</body>
+</html>
